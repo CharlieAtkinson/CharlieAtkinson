@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-I am a **Robotics & AI Graduate** from the **University of Hull** 🇬🇧 (with full right to work in the UK), focused on bridging the gap between theoretical models and practical, production-ready intelligent systems.
+I am a **Robotics & AI Graduate** from the **University of Hull** 🇬🇧 (with full right to work in the UK and Canada), focused on bridging the gap between theoretical models and practical, production-ready intelligent systems.
 
 - 🧠 **Focus Areas:** Applied Machine Learning, Data Engineering & Intelligent Automation.
 - 🛠️ **Hands-on Experience:** Architecting cloud data pipelines on AWS, training bidirectional LSTMs for NLP, deploying predictive classification models, and developing robotics applications.
